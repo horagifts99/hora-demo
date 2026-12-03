@@ -4,9 +4,9 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="theme-color" content="#783B4A" />
-<link rel="manifest" href="/hora-app/manifest.webmanifest" />
-<link rel="icon" href="/hora-app/logo.png" />
-<link rel="apple-touch-icon" href="/hora-app/icon-192.png" />
+<link rel="manifest" href="/hora-demo/manifest.webmanifest" />
+<link rel="icon" href="/hora-demo/logo.png" />
+<link rel="apple-touch-icon" href="/hora-demo/icon-192.png" />
 <meta name="apple-mobile-web-app-capable" content="yes" />
 <meta name="apple-mobile-web-app-status-bar-style" content="default" />
 <meta name="apple-mobile-web-app-title" content="HORA" />
@@ -18,7 +18,7 @@
 (function () {
   try {
     var K = 'hora-bootfails';
-    var BUILD = '1796298945116'; // replaced at build time; a new deploy gets a fresh counter
+    var BUILD = '1796299517425'; // replaced at build time; a new deploy gets a fresh counter
     var now = Date.now();
     var rec = JSON.parse(localStorage.getItem(K) || '{"n":0,"t":0}');
     if (rec.v !== BUILD) { rec = { n: 0, t: 0, v: BUILD }; localStorage.removeItem('hora-safe-boot'); } // a fix that shipped after a crash loop inherits neither its counter nor its guard flag
@@ -53,8 +53,8 @@
   } catch (e) { /* storage blocked: stay passive, app boots normally */ }
 })();
 </script>
-  <script type="module" crossorigin src="/hora-app/assets/index-C82uGHt2.js"></script>
-  <link rel="stylesheet" crossorigin href="/hora-app/assets/index-BjW9TJ5f.css">
-<link rel="manifest" href="/hora-app/manifest.webmanifest"></head>
+  <script type="module" crossorigin src="/hora-demo/assets/index-BIUpmULs.js"></script>
+  <link rel="stylesheet" crossorigin href="/hora-demo/assets/index-BxHVaWYQ.css">
+<link rel="manifest" href="/hora-demo/manifest.webmanifest"></head>
 <body><div id="root"></div></body>
 </html>
