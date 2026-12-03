@@ -18,7 +18,7 @@
 (function () {
   try {
     var K = 'hora-bootfails';
-    var BUILD = '1796299517425'; // replaced at build time; a new deploy gets a fresh counter
+    var BUILD = '1796299820709'; // replaced at build time; a new deploy gets a fresh counter
     var now = Date.now();
     var rec = JSON.parse(localStorage.getItem(K) || '{"n":0,"t":0}');
     if (rec.v !== BUILD) { rec = { n: 0, t: 0, v: BUILD }; localStorage.removeItem('hora-safe-boot'); } // a fix that shipped after a crash loop inherits neither its counter nor its guard flag
@@ -53,7 +53,7 @@
   } catch (e) { /* storage blocked: stay passive, app boots normally */ }
 })();
 </script>
-  <script type="module" crossorigin src="/hora-demo/assets/index-BIUpmULs.js"></script>
+  <script type="module" crossorigin src="/hora-demo/assets/index-BQSlXlqW.js"></script>
   <link rel="stylesheet" crossorigin href="/hora-demo/assets/index-BxHVaWYQ.css">
 <link rel="manifest" href="/hora-demo/manifest.webmanifest"></head>
 <body><div id="root"></div></body>
